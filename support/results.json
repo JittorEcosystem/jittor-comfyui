@@ -6,5 +6,60 @@
     "command": "python tools/run_host_tests.py"
   },
   "official_runs": {},
-  "suites": {}
+  "suites": {
+    "smoke:ascend": {
+      "schema_version": 1,
+      "backend": "jittor",
+      "device": "ascend",
+      "hardware": "Ascend 910B3",
+      "hardware_source": "probe",
+      "hardware_probe": "+------------------------------------------------------------------------------------------------+\n| npu-smi 25.5.1                   Version: 25.5.1                                               |\n+---------------------------+---------------+----------------------------------------------------+\n| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|\n| Chip                      | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |\n+===========================+===============+====================================================+\n| 0     910B3               | OK            | 128.9       41                0    / 0             |\n| 0                         | 0000:C1:00.0  | 14          0    / 0          27027/ 65536         |\n+===========================+===============+====================================================+\n| 1     910B3               | OK            | 88.9        35                0    / 0             |\n| 0                         | 0000:C2:00.0  | 0           0    / 0          57279/ 65536         |\n+===========================+===============+====================================================+\n| 2     910B3               | OK            | 88.1        39                0    / 0             |\n| 0                         | 0000:81:00.0  | 0           0    / 0          3470 / 65536         |\n+===========================+===============+====================================================+\n| 3     910B3               | OK            | 95.1        36                0    / 0             |\n| 0                         | 0000:82:00.0  | 0           0    / 0          3463 / 65536         |\n+===========================+===============+====================================================+\n| 4     910B3               | OK            | 94.1        43                0    / 0             |\n| 0                         | 0000:01:00.0  | 0           0    / 0          60593/ 65536         |\n+===========================+===============+====================================================+\n| 5     910B3               | OK            | 94.8        41                0    / 0             |\n| 0                         | 0000:02:00.0  | 0           0    / 0          3755 / 65536         |\n+===========================+===============+====================================================+\n| 6     910B3               | OK            | 90.7        44                0    / 0             |\n| 0                         | 0000:41:00.0  | 0           0    / 0          3432 / 65536         |\n+===========================+===============+====================================================+\n| 7     910B3               | OK            | 92.0        42                0    / 0             |\n| 0                         | 0000:42:00.0  | 0           0    / 0          60585/ 65536         |\n+===========================+===============+====================================================+\n+---------------------------+---------------+----------------------------------------------------+\n| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |\n+===========================+===============+====================================================+\n| 0       0                 | 3093099       | python                   | 23610                   |\n+===========================+===============+====================================================+\n| 1       0                 | 177980        | VLLMEngineCor            | 53761                   |\n+===========================+===============+====================================================+\n| No running processes found in NPU 2                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 3                                                            |\n+===========================+===========",
+      "framework_commit": "46ab3ae961c96ff63f0cc9b0f58155f58bdaafc1",
+      "framework_repository": "https://github.com/uyzhang/jittor",
+      "integration_branch": "task/compat-ascend-2.0.2",
+      "suite": "smoke",
+      "suites": {
+        "smoke": [
+          "tests-unit/execution_test/test_execution_list.py"
+        ]
+      },
+      "command": [
+        "/beegfs/home/yizhang/projects/jittor-lab/_state/minimax-h3/venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--junitxml",
+        "/beegfs/home/yizhang/projects/jittor-lab/_state/minimax-h3/eco-evidence/jittor-comfyui-smoke.json.junit.xml",
+        "tests-unit/execution_test/test_execution_list.py"
+      ],
+      "exit_code": 0,
+      "nodes": [
+        "upstream.snapshot.tests-unit.execution_test.test_execution_list::test_dynamic_prompt_can_override_ephemeral_node_without_mutating_it",
+        "upstream.snapshot.tests-unit.execution_test.test_execution_list::test_inhibit_nodes_removes_body_and_releases_downstream_node",
+        "upstream.snapshot.tests-unit.execution_test.test_execution_list::test_inhibit_nodes_ignores_nodes_which_are_not_pending",
+        "upstream.snapshot.tests-unit.execution_test.test_execution_list::test_inhibit_nodes_requires_staged_control_node",
+        "upstream.snapshot.tests-unit.execution_test.test_execution_list::test_control_node_cannot_inhibit_itself",
+        "upstream.snapshot.tests-unit.execution_test.test_execution_list::test_staged_node_reports_dependencies_added_during_lazy_status",
+        "upstream.snapshot.tests-unit.execution_test.test_execution_list::test_external_block_carries_a_result_to_its_node",
+        "upstream.snapshot.tests-unit.execution_test.test_execution_list::test_multiple_external_blocks_can_be_released"
+      ],
+      "failed_nodes": [],
+      "skipped_nodes": [],
+      "upstream_commit": "0263e48806e5be43fa926d3961caac29cd268d84",
+      "upstream_version": "master",
+      "versions": {
+        "jittor": "2.0.2",
+        "jittor-compat": "2.0.2",
+        "comfy": null
+      },
+      "recorded_at": "2026-11-18T21:47:49.698900+00:00",
+      "collected": 8,
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0
+    }
+  }
 }
