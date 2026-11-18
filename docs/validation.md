@@ -27,10 +27,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
-| NVIDIA / CUDA | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
+| CPU | 阻塞 | 执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子） |
+| NVIDIA / CUDA | 阻塞 | 执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子） |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
+| Ascend | 阻塞 | 执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子） |
 
 <a id="websockets-api-example"></a>
 
@@ -40,10 +40,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
-| NVIDIA / CUDA | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
+| CPU | 阻塞 | 执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子） |
+| NVIDIA / CUDA | 阻塞 | 执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子） |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
+| Ascend | 阻塞 | 执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子） |
 
 <a id="websockets-api-example-ws-images"></a>
 
@@ -53,7 +53,7 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
-| NVIDIA / CUDA | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
+| CPU | 阻塞 | 执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子） |
+| NVIDIA / CUDA | 阻塞 | 执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子） |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
+| Ascend | 阻塞 | 执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子） |
