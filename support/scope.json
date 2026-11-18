@@ -23,10 +23,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
+            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
+            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -36,7 +44,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
+            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+          }
         }
       }
     },
@@ -50,10 +62,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
+            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
+            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -63,7 +83,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
+            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+          }
         }
       }
     },
@@ -77,10 +101,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
+            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
+            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -90,7 +122,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
+            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+          }
         }
       }
     }

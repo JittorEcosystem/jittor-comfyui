@@ -27,10 +27,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
+| NVIDIA / CUDA | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
 
 <a id="websockets-api-example"></a>
 
@@ -40,10 +40,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
+| NVIDIA / CUDA | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
 
 <a id="websockets-api-example-ws-images"></a>
 
@@ -53,7 +53,7 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
+| NVIDIA / CUDA | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重 |
