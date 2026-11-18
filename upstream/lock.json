@@ -4,10 +4,31 @@
   "repository": "https://github.com/Comfy-Org/ComfyUI",
   "version": "master",
   "commit": "0263e48806e5be43fa926d3961caac29cd268d84",
-  "snapshot": false,
+  "snapshot": "selected-tests",
   "examples": {
     "script_examples/basic_api_example.py": "file",
     "script_examples/websockets_api_example.py": "file"
   },
-  "interpretation": "The official source, examples, tests and weights are fetched from upstream at this commit; no snapshot and no example code is vendored. Each entry under examples is an upstream path and its kind (dir or file), recorded from the GitHub contents API at this commit."
+  "interpretation": "The official source, examples, tests and weights are fetched from upstream at this commit. This repository vendors no package code and no examples; upstream/snapshot/ keeps only the selected official tests and the licence, each with its SHA-256 in files.",
+  "files": {
+    "tests-unit/conftest.py": "dfec6c602136e881b136b55a907a6c916873a84b166d0b60db7f1515abfe44a6",
+    "tests-unit/execution_test/test_execution_list.py": "779dd203ffb63879d67fe3f2ca40a3c043c6a66167a79948e240fdde9c285038",
+    "tests-unit/execution_test/test_execute_reentry.py": "608823a7211d6ddba82e3a0ffb69bd44351371370149eba8ee95bc7d612a7a86",
+    "tests-unit/execution_test/dynamic_group_test.py": "ded86bb0a12b7f84f0e17a232640e50fe5df208b198aa988f98c9509f294321f"
+  },
+  "snapshot_root": "upstream/snapshot",
+  "license": {
+    "path": "LICENSE",
+    "source": "LICENSE",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "test_suites": {
+    "smoke": [
+      "tests-unit/execution_test/test_execution_list.py"
+    ],
+    "execution": [
+      "tests-unit/execution_test/test_execute_reentry.py",
+      "tests-unit/execution_test/dynamic_group_test.py"
+    ]
+  }
 }
