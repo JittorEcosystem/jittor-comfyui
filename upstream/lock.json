@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "package": "comfy",
+  "repository": "https://github.com/Comfy-Org/ComfyUI",
+  "version": "master",
+  "commit": "0263e48806e5be43fa926d3961caac29cd268d84",
+  "snapshot": false,
+  "interpretation": "The official source, tests and weights are fetched from upstream at this commit; no snapshot is vendored."
+}
