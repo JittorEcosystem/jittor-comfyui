@@ -27,10 +27,10 @@ Upstream example: [`script_examples/basic_api_example.py`](https://github.com/Co
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| CPU | Blocked | ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here |
+| NVIDIA / CUDA | Blocked | ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Unverified | All configurations unverified |
+| Ascend | Blocked | ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here |
 
 <a id="websockets-api-example"></a>
 
@@ -40,10 +40,10 @@ Upstream example: [`script_examples/websockets_api_example.py`](https://github.c
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| CPU | Blocked | ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here |
+| NVIDIA / CUDA | Blocked | ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Unverified | All configurations unverified |
+| Ascend | Blocked | ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here |
 
 <a id="websockets-api-example-ws-images"></a>
 
@@ -53,7 +53,7 @@ Upstream example: [`script_examples/websockets_api_example_ws_images.py`](https:
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| CPU | Blocked | ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here |
+| NVIDIA / CUDA | Blocked | ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Unverified | All configurations unverified |
+| Ascend | Blocked | ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here |
