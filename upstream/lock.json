@@ -5,5 +5,9 @@
   "version": "master",
   "commit": "0263e48806e5be43fa926d3961caac29cd268d84",
   "snapshot": false,
-  "interpretation": "The official source, tests and weights are fetched from upstream at this commit; no snapshot is vendored."
+  "examples": {
+    "script_examples/basic_api_example.py": "file",
+    "script_examples/websockets_api_example.py": "file"
+  },
+  "interpretation": "The official source, examples, tests and weights are fetched from upstream at this commit; no snapshot and no example code is vendored. Each entry under examples is an upstream path and its kind (dir or file), recorded from the GitHub contents API at this commit."
 }

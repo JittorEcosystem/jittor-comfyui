@@ -10,7 +10,7 @@ Rendered from the same scope and evidence as the support table; every task has a
 
 ## Unit tests
 
-Recorded host: 8 passed, 0 skipped (`python tools/run_host_tests.py`). Pins, the task/scope model, example parsing and packaging only; no device acceptance.
+Recorded host: 7 passed, 0 skipped (`python tools/run_host_tests.py`). Pins, the task/scope model, the upstream example inventory and packaging only; no device acceptance.
 
 | Device | Result |
 | --- | --- |
@@ -19,11 +19,24 @@ Recorded host: 8 passed, 0 skipped (`python tools/run_host_tests.py`). Pins, the
 | AMD / ROCm | Unverified |
 | Ascend | Unverified |
 
-<a id="api-surface"></a>
+<a id="basic-api"></a>
 
-## The ComfyUI HTTP surface
+## Basic HTTP API
 
-Example: [`examples/api-surface.py`](../examples/api-surface.py)
+Upstream example: [`script_examples/basic_api_example.py`](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/basic_api_example.py)
+
+| Device | Result | Uncovered |
+| --- | --- | --- |
+| CPU | Unverified | All configurations unverified |
+| NVIDIA / CUDA | Unverified | All configurations unverified |
+| AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
+| Ascend | Unverified | All configurations unverified |
+
+<a id="websockets-api"></a>
+
+## WebSocket API
+
+Upstream example: [`script_examples/websockets_api_example.py`](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example.py)
 
 | Device | Result | Uncovered |
 | --- | --- | --- |

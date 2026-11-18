@@ -7,4 +7,5 @@ Unit tests first, then the common core tasks. A state is the declared support bo
 | Task | CPU | NVIDIA / CUDA | AMD / ROCm | Ascend |
 | --- | --- | --- | --- | --- |
 | [Unit tests](testing.md) | Verified | Unverified | Unverified | Unverified |
-| [The ComfyUI HTTP surface](../examples/api-surface.py) | Unverified | Unverified | Not applicable | Unverified |
+| [Basic HTTP API](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/basic_api_example.py) | Unverified | Unverified | Not applicable | Unverified |
+| [WebSocket API](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example.py) | Unverified | Unverified | Not applicable | Unverified |

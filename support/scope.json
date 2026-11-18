@@ -4,19 +4,48 @@
   "in_scope": [
     "the pinned comfy checkout (0263e48806e5be43fa926d3961caac29cd268d84)",
     "Puts the compat layer inside a real large application: node-graph execution, model management and memory policy",
+    "the official upstream examples at that commit",
     "the declared support boundary and validation state"
   ],
   "out_of_scope": [
-    "modifying the upstream checkout",
+    "modifying or copying the upstream checkout",
     "device support claims without a recorded run",
     "ROCm"
   ],
   "cases": [
     {
-      "id": "api-surface",
+      "id": "basic-api",
+      "example": "script_examples/basic_api_example.py",
       "title": {
-        "zh": "ComfyUI HTTP 接口面",
-        "en": "The ComfyUI HTTP surface"
+        "zh": "基础 HTTP API",
+        "en": "Basic HTTP API"
+      },
+      "official_paths": [],
+      "backends": {
+        "cpu": {
+          "status": "unverified"
+        },
+        "cuda": {
+          "status": "unverified"
+        },
+        "rocm": {
+          "status": "not_applicable",
+          "scope": {
+            "zh": "ROCm 不在本仓范围内",
+            "en": "ROCm is out of scope for this repository"
+          }
+        },
+        "ascend": {
+          "status": "unverified"
+        }
+      }
+    },
+    {
+      "id": "websockets-api",
+      "example": "script_examples/websockets_api_example.py",
+      "title": {
+        "zh": "WebSocket API",
+        "en": "WebSocket API"
       },
       "official_paths": [],
       "backends": {

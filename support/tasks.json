@@ -1,6 +1,10 @@
 {
-  "examples/api-surface.py": {
-    "zh": "ComfyUI HTTP 接口面",
-    "en": "The ComfyUI HTTP surface"
+  "script_examples/basic_api_example.py": {
+    "zh": "基础 HTTP API",
+    "en": "Basic HTTP API"
+  },
+  "script_examples/websockets_api_example.py": {
+    "zh": "WebSocket API",
+    "en": "WebSocket API"
   }
 }
