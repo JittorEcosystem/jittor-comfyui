@@ -1,0 +1,10 @@
+# 快速开始
+
+1. 按 Jittor 的方式安装 `2.0.2`（`0a23c2410cf3571e15200466b4caf4019f90d8cf`）并启用 `jittor.compat`（`JITTOR_TORCH_SHIM=1`）；
+2. 安装上游 `comfy` 到这个提交：`https://github.com/Comfy-Org/ComfyUI` @ `0263e48806e5be43fa926d3961caac29cd268d84`；
+3. 用官方 API 原样使用，不引用本仓的任何运行时补丁；
+4. 跑一次[上游测试](upstream-guide.md)并把环境、卡数与结果补到[验证状态](validation.md)。
+
+原因：把 compat 放进一个真实的大型应用里验证：节点图执行、模型管理、内存策略。
+
+本 checkout 尚未做过设备验证，命令以上游文档为准。
