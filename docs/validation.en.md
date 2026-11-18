@@ -17,7 +17,11 @@ Recorded host: 10 passed, 0 skipped (`python tools/run_host_tests.py`). Pins, th
 | CPU | Unverified |
 | NVIDIA / CUDA | Unverified |
 | AMD / ROCm | Unverified |
-| Ascend | Unverified |
+| Ascend | Verified |
+
+**Official suites / Ascend**
+
+- `smoke`: 8 collected, 8 passed, 0 failed, 0 skipped; hardware Ascend 910B3 (probe); commit `0263e48806e5`
 
 <a id="basic-api-example"></a>
 
@@ -27,10 +31,10 @@ Upstream example: [`script_examples/basic_api_example.py`](https://github.com/Co
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide |
-| NVIDIA / CUDA | Blocked | The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide |
+| CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+| NVIDIA / CUDA | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide |
+| Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 
 <a id="websockets-api-example"></a>
 
@@ -40,10 +44,10 @@ Upstream example: [`script_examples/websockets_api_example.py`](https://github.c
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide |
-| NVIDIA / CUDA | Blocked | The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide |
+| CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+| NVIDIA / CUDA | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide |
+| Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 
 <a id="websockets-api-example-ws-images"></a>
 
@@ -53,7 +57,7 @@ Upstream example: [`script_examples/websockets_api_example_ws_images.py`](https:
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide |
-| NVIDIA / CUDA | Blocked | The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide |
+| CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+| NVIDIA / CUDA | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide |
+| Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
