@@ -14,7 +14,7 @@
   ],
   "cases": [
     {
-      "id": "basic-api",
+      "id": "basic-api-example",
       "example": "script_examples/basic_api_example.py",
       "title": {
         "zh": "基础 HTTP API",
@@ -41,11 +41,38 @@
       }
     },
     {
-      "id": "websockets-api",
+      "id": "websockets-api-example",
       "example": "script_examples/websockets_api_example.py",
       "title": {
         "zh": "WebSocket API",
         "en": "WebSocket API"
+      },
+      "official_paths": [],
+      "backends": {
+        "cpu": {
+          "status": "unverified"
+        },
+        "cuda": {
+          "status": "unverified"
+        },
+        "rocm": {
+          "status": "not_applicable",
+          "scope": {
+            "zh": "ROCm 不在本仓范围内",
+            "en": "ROCm is out of scope for this repository"
+          }
+        },
+        "ascend": {
+          "status": "unverified"
+        }
+      }
+    },
+    {
+      "id": "websockets-api-example-ws-images",
+      "example": "script_examples/websockets_api_example_ws_images.py",
+      "title": {
+        "zh": "WebSocket 图像流",
+        "en": "WebSocket image stream"
       },
       "official_paths": [],
       "backends": {
