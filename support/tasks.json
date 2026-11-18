@@ -6,5 +6,9 @@
   "script_examples/websockets_api_example.py": {
     "zh": "WebSocket API",
     "en": "WebSocket API"
+  },
+  "script_examples/websockets_api_example_ws_images.py": {
+    "zh": "WebSocket 图像流",
+    "en": "WebSocket image stream"
   }
 }

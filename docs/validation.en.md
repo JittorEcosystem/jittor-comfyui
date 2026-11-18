@@ -19,7 +19,7 @@ Recorded host: 10 passed, 0 skipped (`python tools/run_host_tests.py`). Pins, th
 | AMD / ROCm | Unverified |
 | Ascend | Unverified |
 
-<a id="basic-api"></a>
+<a id="basic-api-example"></a>
 
 ## Basic HTTP API
 
@@ -32,11 +32,24 @@ Upstream example: [`script_examples/basic_api_example.py`](https://github.com/Co
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Unverified | All configurations unverified |
 
-<a id="websockets-api"></a>
+<a id="websockets-api-example"></a>
 
 ## WebSocket API
 
 Upstream example: [`script_examples/websockets_api_example.py`](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example.py)
+
+| Device | Result | Uncovered |
+| --- | --- | --- |
+| CPU | Unverified | All configurations unverified |
+| NVIDIA / CUDA | Unverified | All configurations unverified |
+| AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
+| Ascend | Unverified | All configurations unverified |
+
+<a id="websockets-api-example-ws-images"></a>
+
+## WebSocket image stream
+
+Upstream example: [`script_examples/websockets_api_example_ws_images.py`](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example_ws_images.py)
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
