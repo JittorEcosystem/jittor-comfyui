@@ -25,15 +25,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
-            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+            "zh": "执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子）",
+            "en": "The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
-            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+            "zh": "执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子）",
+            "en": "The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide"
           }
         },
         "rocm": {
@@ -46,8 +46,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
-            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+            "zh": "执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子）",
+            "en": "The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide"
           }
         }
       }
@@ -64,15 +64,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
-            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+            "zh": "执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子）",
+            "en": "The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
-            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+            "zh": "执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子）",
+            "en": "The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide"
           }
         },
         "rocm": {
@@ -85,8 +85,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
-            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+            "zh": "执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子）",
+            "en": "The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide"
           }
         }
       }
@@ -103,15 +103,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
-            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+            "zh": "执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子）",
+            "en": "The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
-            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+            "zh": "执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子）",
+            "en": "The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide"
           }
         },
         "rocm": {
@@ -124,8 +124,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "ComfyUI 是需要其自身 checkout 与模型文件的应用而非可安装包；本环境没有该 checkout，也没有权重",
-            "en": "ComfyUI is an application that needs its own checkout and model files, not an installable package; neither is available here"
+            "zh": "执行层测试会经 nodes → comfy.sd → model_management → comfy_kitchen 拉入整个模型栈；装齐 comfy-aimdo/comfy-kitchen 后止于 `torch.ops.aten.detach`（compat 未提供 aten 算子）",
+            "en": "The execution tests transitively import the whole model stack (nodes -> comfy.sd -> model_management -> comfy_kitchen); with comfy-aimdo and comfy-kitchen installed the import stops at torch.ops.aten.detach, which compat does not provide"
           }
         }
       }
