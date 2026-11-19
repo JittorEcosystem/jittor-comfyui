@@ -7,6 +7,6 @@
 | 任务 | CPU | NVIDIA / CUDA | AMD / ROCm | Ascend |
 | --- | --- | --- | --- | --- |
 | [单测](testing.md) | 未验证 | 未验证 | 未验证 | 已验证 |
-| [基础 HTTP API](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/basic_api_example.py) | 阻塞 | 未验证 | 不适用 | 阻塞 |
-| [WebSocket API](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example.py) | 阻塞 | 未验证 | 不适用 | 阻塞 |
-| [WebSocket 图像流](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example_ws_images.py) | 阻塞 | 未验证 | 不适用 | 阻塞 |
+| [基础 HTTP API](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/basic_api_example.py) | 阻塞 | 阻塞 | 不适用 | 阻塞 |
+| [WebSocket API](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example.py) | 阻塞 | 阻塞 | 不适用 | 阻塞 |
+| [WebSocket 图像流](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example_ws_images.py) | 阻塞 | 阻塞 | 不适用 | 阻塞 |

@@ -7,6 +7,6 @@ Unit tests first, then the common core tasks. A state is upgraded only after a r
 | Task | CPU | NVIDIA / CUDA | AMD / ROCm | Ascend |
 | --- | --- | --- | --- | --- |
 | [Unit tests](testing.md) | Unverified | Unverified | Unverified | Verified |
-| [Basic HTTP API](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/basic_api_example.py) | Blocked | Unverified | Not applicable | Blocked |
-| [WebSocket API](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example.py) | Blocked | Unverified | Not applicable | Blocked |
-| [WebSocket image stream](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example_ws_images.py) | Blocked | Unverified | Not applicable | Blocked |
+| [Basic HTTP API](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/basic_api_example.py) | Blocked | Blocked | Not applicable | Blocked |
+| [WebSocket API](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example.py) | Blocked | Blocked | Not applicable | Blocked |
+| [WebSocket image stream](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example_ws_images.py) | Blocked | Blocked | Not applicable | Blocked |

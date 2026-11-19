@@ -32,7 +32,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 未验证 | 此前三项客户端示例完成时，SD1.5 服务端使用原生 PyTorch 2.15.0+cu132。Jittor CUDA 验收待使用明确启用兼容前端的服务端重新执行。 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 上的 Jittor 服务端启动在 torch.backends.cudnn.is_available 处失败，尚未处理客户端生成请求。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 
@@ -45,7 +45,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 未验证 | 此前三项客户端示例完成时，SD1.5 服务端使用原生 PyTorch 2.15.0+cu132。Jittor CUDA 验收待使用明确启用兼容前端的服务端重新执行。 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 上的 Jittor 服务端启动在 torch.backends.cudnn.is_available 处失败，尚未处理客户端生成请求。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 
@@ -58,6 +58,6 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 未验证 | 此前三项客户端示例完成时，SD1.5 服务端使用原生 PyTorch 2.15.0+cu132。Jittor CUDA 验收待使用明确启用兼容前端的服务端重新执行。 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 上的 Jittor 服务端启动在 torch.backends.cudnn.is_available 处失败，尚未处理客户端生成请求。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
