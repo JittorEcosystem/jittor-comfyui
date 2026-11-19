@@ -32,9 +32,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 已验证 | official suite script_examples/basic_api_example.py |
-
-证据：`support/results.json` 的 `basic-api-example:cuda`（`python tools/run_upstream_tests.py` 生成）。
+| NVIDIA / CUDA | 未验证 | 此前三项客户端示例完成时，SD1.5 服务端使用原生 PyTorch 2.15.0+cu132。Jittor CUDA 验收待使用明确启用兼容前端的服务端重新执行。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 
@@ -47,9 +45,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 已验证 | official suite script_examples/websockets_api_example.py |
-
-证据：`support/results.json` 的 `websockets-api-example:cuda`（`python tools/run_upstream_tests.py` 生成）。
+| NVIDIA / CUDA | 未验证 | 此前三项客户端示例完成时，SD1.5 服务端使用原生 PyTorch 2.15.0+cu132。Jittor CUDA 验收待使用明确启用兼容前端的服务端重新执行。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 
@@ -62,8 +58,6 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 已验证 | official suite script_examples/websockets_api_example_ws_images.py |
-
-证据：`support/results.json` 的 `websockets-api-example-ws-images:cuda`（`python tools/run_upstream_tests.py` 生成）。
+| NVIDIA / CUDA | 未验证 | 此前三项客户端示例完成时，SD1.5 服务端使用原生 PyTorch 2.15.0+cu132。Jittor CUDA 验收待使用明确启用兼容前端的服务端重新执行。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |

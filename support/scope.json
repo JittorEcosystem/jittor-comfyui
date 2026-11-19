@@ -30,10 +30,11 @@
           }
         },
         "cuda": {
-          "status": "bounded_pass",
-          "run_id": "basic-api-example:cuda",
-          "hardware": "NVIDIA GeForce RTX 4090",
-          "scope": "official suite script_examples/basic_api_example.py"
+          "status": "unverified",
+          "scope": {
+            "zh": "此前三项客户端示例完成时，SD1.5 服务端使用原生 PyTorch 2.15.0+cu132。Jittor CUDA 验收待使用明确启用兼容前端的服务端重新执行。",
+            "en": "The client examples completed against an SD1.5 server using native PyTorch 2.15.0+cu132. CUDA validation is pending a rerun against a server with the Jittor compatibility frontend active."
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -68,10 +69,11 @@
           }
         },
         "cuda": {
-          "status": "bounded_pass",
-          "run_id": "websockets-api-example:cuda",
-          "hardware": "NVIDIA GeForce RTX 4090",
-          "scope": "official suite script_examples/websockets_api_example.py"
+          "status": "unverified",
+          "scope": {
+            "zh": "此前三项客户端示例完成时，SD1.5 服务端使用原生 PyTorch 2.15.0+cu132。Jittor CUDA 验收待使用明确启用兼容前端的服务端重新执行。",
+            "en": "The client examples completed against an SD1.5 server using native PyTorch 2.15.0+cu132. CUDA validation is pending a rerun against a server with the Jittor compatibility frontend active."
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -106,10 +108,11 @@
           }
         },
         "cuda": {
-          "status": "bounded_pass",
-          "run_id": "websockets-api-example-ws-images:cuda",
-          "hardware": "NVIDIA GeForce RTX 4090",
-          "scope": "official suite script_examples/websockets_api_example_ws_images.py"
+          "status": "unverified",
+          "scope": {
+            "zh": "此前三项客户端示例完成时，SD1.5 服务端使用原生 PyTorch 2.15.0+cu132。Jittor CUDA 验收待使用明确启用兼容前端的服务端重新执行。",
+            "en": "The client examples completed against an SD1.5 server using native PyTorch 2.15.0+cu132. CUDA validation is pending a rerun against a server with the Jittor compatibility frontend active."
+          }
         },
         "rocm": {
           "status": "not_applicable",
