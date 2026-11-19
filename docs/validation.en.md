@@ -4,7 +4,7 @@
 
 Rendered from the same scope and evidence as the support table; every task has a fixed section.
 
-[支持范围](support.md) · [测试说明](testing.md)
+[Feature and hardware support](support.en.md) · [Acceptance and reproduction](testing.en.md)
 
 <a id="unit-tests"></a>
 
@@ -29,14 +29,14 @@ Recorded host: 10 passed, 0 skipped (`python tools/run_host_tests.py`). Pins, th
 
 Upstream example: [`script_examples/basic_api_example.py`](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/basic_api_example.py)
 
-| Device | Result | Uncovered |
+| Device | Result | Scope and limitations |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | NVIDIA / CUDA | Verified | official suite script_examples/basic_api_example.py |
-
-Evidence: `basic-api-example:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+
+Evidence: `basic-api-example:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).
 
 <a id="websockets-api-example"></a>
 
@@ -44,14 +44,14 @@ Evidence: `basic-api-example:cuda` in `support/results.json` (written by `python
 
 Upstream example: [`script_examples/websockets_api_example.py`](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example.py)
 
-| Device | Result | Uncovered |
+| Device | Result | Scope and limitations |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | NVIDIA / CUDA | Verified | official suite script_examples/websockets_api_example.py |
-
-Evidence: `websockets-api-example:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+
+Evidence: `websockets-api-example:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).
 
 <a id="websockets-api-example-ws-images"></a>
 
@@ -59,11 +59,11 @@ Evidence: `websockets-api-example:cuda` in `support/results.json` (written by `p
 
 Upstream example: [`script_examples/websockets_api_example_ws_images.py`](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example_ws_images.py)
 
-| Device | Result | Uncovered |
+| Device | Result | Scope and limitations |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | NVIDIA / CUDA | Verified | official suite script_examples/websockets_api_example_ws_images.py |
-
-Evidence: `websockets-api-example-ws-images:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+
+Evidence: `websockets-api-example-ws-images:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).

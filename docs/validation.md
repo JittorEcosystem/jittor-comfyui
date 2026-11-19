@@ -4,7 +4,7 @@
 
 与支持表由同一份范围和证据生成，每项任务有固定章节。
 
-[支持范围](support.md) · [测试说明](testing.md)
+[功能与芯片支持](support.md) · [验收与复现方法](testing.md)
 
 <a id="unit-tests"></a>
 
@@ -29,14 +29,14 @@
 
 上游示例: [`script_examples/basic_api_example.py`](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/basic_api_example.py)
 
-| 设备 | 结果 | 未覆盖范围 |
+| 设备 | 结果 | 验证范围与限制 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 | NVIDIA / CUDA | 已验证 | official suite script_examples/basic_api_example.py |
-
-证据：`support/results.json` 的 `basic-api-example:cuda`（`python tools/run_upstream_tests.py` 生成）。
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
+
+证据：`support/results.json` 的 `basic-api-example:cuda`（`python tools/run_upstream_tests.py` 生成）。
 
 <a id="websockets-api-example"></a>
 
@@ -44,14 +44,14 @@
 
 上游示例: [`script_examples/websockets_api_example.py`](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example.py)
 
-| 设备 | 结果 | 未覆盖范围 |
+| 设备 | 结果 | 验证范围与限制 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 | NVIDIA / CUDA | 已验证 | official suite script_examples/websockets_api_example.py |
-
-证据：`support/results.json` 的 `websockets-api-example:cuda`（`python tools/run_upstream_tests.py` 生成）。
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
+
+证据：`support/results.json` 的 `websockets-api-example:cuda`（`python tools/run_upstream_tests.py` 生成）。
 
 <a id="websockets-api-example-ws-images"></a>
 
@@ -59,11 +59,11 @@
 
 上游示例: [`script_examples/websockets_api_example_ws_images.py`](https://github.com/Comfy-Org/ComfyUI/blob/0263e48806e5be43fa926d3961caac29cd268d84/script_examples/websockets_api_example_ws_images.py)
 
-| 设备 | 结果 | 未覆盖范围 |
+| 设备 | 结果 | 验证范围与限制 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 | NVIDIA / CUDA | 已验证 | official suite script_examples/websockets_api_example_ws_images.py |
-
-证据：`support/results.json` 的 `websockets-api-example-ws-images:cuda`（`python tools/run_upstream_tests.py` 生成）。
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
+
+证据：`support/results.json` 的 `websockets-api-example-ws-images:cuda`（`python tools/run_upstream_tests.py` 生成）。
