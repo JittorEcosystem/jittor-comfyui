@@ -45,8 +45,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件",
-            "en": "The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files"
+            "zh": "官方 execution_test 套件已在 Ascend 上通过 8/8。此脚本指定 v1-5-pruned-emaonly.safetensors。本机已有的本地服务报告 CPU 设备，CheckpointLoaderSimple 的模型列表为空。该示例仍需 Ascend 服务及指定模型。",
+            "en": "The official execution_test suite passed 8/8 on Ascend. This script requests v1-5-pruned-emaonly.safetensors. The existing local service reports a CPU device and an empty CheckpointLoaderSimple model list. The example still requires an Ascend service with the specified model."
           }
         }
       }
@@ -83,8 +83,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件",
-            "en": "The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files"
+            "zh": "官方 execution_test 套件已在 Ascend 上通过 8/8。此脚本指定 v1-5-pruned-emaonly.safetensors。本机已有的本地服务报告 CPU 设备，CheckpointLoaderSimple 的模型列表为空。该示例仍需 Ascend 服务及指定模型。",
+            "en": "The official execution_test suite passed 8/8 on Ascend. This script requests v1-5-pruned-emaonly.safetensors. The existing local service reports a CPU device and an empty CheckpointLoaderSimple model list. The example still requires an Ascend service with the specified model."
           }
         }
       }
@@ -121,8 +121,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件",
-            "en": "The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files"
+            "zh": "官方 execution_test 套件已在 Ascend 上通过 8/8。此脚本指定 v1-5-pruned-emaonly.safetensors。本机已有的本地服务报告 CPU 设备，CheckpointLoaderSimple 的模型列表为空。该示例仍需 Ascend 服务及指定模型。",
+            "en": "The official execution_test suite passed 8/8 on Ascend. This script requests v1-5-pruned-emaonly.safetensors. The existing local service reports a CPU device and an empty CheckpointLoaderSimple model list. The example still requires an Ascend service with the specified model."
           }
         }
       }

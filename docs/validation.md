@@ -34,7 +34,7 @@
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 | NVIDIA / CUDA | 已验证 | official suite script_examples/basic_api_example.py |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
+| Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上通过 8/8。此脚本指定 v1-5-pruned-emaonly.safetensors。本机已有的本地服务报告 CPU 设备，CheckpointLoaderSimple 的模型列表为空。该示例仍需 Ascend 服务及指定模型。 |
 
 证据：`support/results.json` 的 `basic-api-example:cuda`（`python tools/run_upstream_tests.py` 生成）。
 
@@ -49,7 +49,7 @@
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 | NVIDIA / CUDA | 已验证 | official suite script_examples/websockets_api_example.py |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
+| Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上通过 8/8。此脚本指定 v1-5-pruned-emaonly.safetensors。本机已有的本地服务报告 CPU 设备，CheckpointLoaderSimple 的模型列表为空。该示例仍需 Ascend 服务及指定模型。 |
 
 证据：`support/results.json` 的 `websockets-api-example:cuda`（`python tools/run_upstream_tests.py` 生成）。
 
@@ -64,6 +64,6 @@
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 | NVIDIA / CUDA | 已验证 | official suite script_examples/websockets_api_example_ws_images.py |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
+| Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上通过 8/8。此脚本指定 v1-5-pruned-emaonly.safetensors。本机已有的本地服务报告 CPU 设备，CheckpointLoaderSimple 的模型列表为空。该示例仍需 Ascend 服务及指定模型。 |
 
 证据：`support/results.json` 的 `websockets-api-example-ws-images:cuda`（`python tools/run_upstream_tests.py` 生成）。

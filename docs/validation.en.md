@@ -34,7 +34,7 @@ Upstream example: [`script_examples/basic_api_example.py`](https://github.com/Co
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | NVIDIA / CUDA | Verified | official suite script_examples/basic_api_example.py |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+| Ascend | Blocked | The official execution_test suite passed 8/8 on Ascend. This script requests v1-5-pruned-emaonly.safetensors. The existing local service reports a CPU device and an empty CheckpointLoaderSimple model list. The example still requires an Ascend service with the specified model. |
 
 Evidence: `basic-api-example:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).
 
@@ -49,7 +49,7 @@ Upstream example: [`script_examples/websockets_api_example.py`](https://github.c
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | NVIDIA / CUDA | Verified | official suite script_examples/websockets_api_example.py |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+| Ascend | Blocked | The official execution_test suite passed 8/8 on Ascend. This script requests v1-5-pruned-emaonly.safetensors. The existing local service reports a CPU device and an empty CheckpointLoaderSimple model list. The example still requires an Ascend service with the specified model. |
 
 Evidence: `websockets-api-example:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).
 
@@ -64,6 +64,6 @@ Upstream example: [`script_examples/websockets_api_example_ws_images.py`](https:
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | NVIDIA / CUDA | Verified | official suite script_examples/websockets_api_example_ws_images.py |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+| Ascend | Blocked | The official execution_test suite passed 8/8 on Ascend. This script requests v1-5-pruned-emaonly.safetensors. The existing local service reports a CPU device and an empty CheckpointLoaderSimple model list. The example still requires an Ascend service with the specified model. |
 
 Evidence: `websockets-api-example-ws-images:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).
