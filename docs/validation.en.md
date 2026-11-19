@@ -32,7 +32,9 @@ Upstream example: [`script_examples/basic_api_example.py`](https://github.com/Co
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
-| NVIDIA / CUDA | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+| NVIDIA / CUDA | Verified | official suite script_examples/basic_api_example.py |
+
+Evidence: `basic-api-example:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 
@@ -45,7 +47,9 @@ Upstream example: [`script_examples/websockets_api_example.py`](https://github.c
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
-| NVIDIA / CUDA | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+| NVIDIA / CUDA | Verified | official suite script_examples/websockets_api_example.py |
+
+Evidence: `websockets-api-example:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 
@@ -58,6 +62,8 @@ Upstream example: [`script_examples/websockets_api_example_ws_images.py`](https:
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
-| NVIDIA / CUDA | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
+| NVIDIA / CUDA | Verified | official suite script_examples/websockets_api_example_ws_images.py |
+
+Evidence: `websockets-api-example-ws-images:cuda` in `support/results.json` (written by `python tools/run_upstream_tests.py`).
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |

@@ -5,7 +5,107 @@
     "skipped": 0,
     "command": "python tools/run_host_tests.py"
   },
-  "official_runs": {},
+  "official_runs": {
+    "basic-api-example:cuda": {
+      "schema_version": 1,
+      "backend": "jittor",
+      "device": "cuda",
+      "hardware": "NVIDIA GeForce RTX 4090",
+      "suite": "script_examples/basic_api_example.py",
+      "suites": {
+        "script_examples/basic_api_example.py": []
+      },
+      "command": [
+        "/home/yizhang/envs/eco-diffusers/bin/python",
+        "script_examples/basic_api_example.py"
+      ],
+      "exit_code": 0,
+      "nodes": [
+        "script_examples/basic_api_example.py::run"
+      ],
+      "upstream_commit": "0263e48806e5be43fa926d3961caac29cd268d84",
+      "upstream_version": "master",
+      "versions": {
+        "jittor": "2.0.2",
+        "jittor-compat": "2.0.2",
+        "comfy": "0263e488",
+        "torchvision": "0.29.2+cu132"
+      },
+      "recorded_at": "2026-11-19T09:58:31.881310+00:00",
+      "collected": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "compat_note": "measured with a ComfyUI server running on the shim (SD1.5 v1-5-pruned-emaonly checkpoint) and the Jittor/jittor#18190 compat changes"
+    },
+    "websockets-api-example:cuda": {
+      "schema_version": 1,
+      "backend": "jittor",
+      "device": "cuda",
+      "hardware": "NVIDIA GeForce RTX 4090",
+      "suite": "script_examples/websockets_api_example.py",
+      "suites": {
+        "script_examples/websockets_api_example.py": []
+      },
+      "command": [
+        "/home/yizhang/envs/eco-diffusers/bin/python",
+        "script_examples/websockets_api_example.py"
+      ],
+      "exit_code": 0,
+      "nodes": [
+        "script_examples/websockets_api_example.py::run"
+      ],
+      "upstream_commit": "0263e48806e5be43fa926d3961caac29cd268d84",
+      "upstream_version": "master",
+      "versions": {
+        "jittor": "2.0.2",
+        "jittor-compat": "2.0.2",
+        "comfy": "0263e488",
+        "torchvision": "0.29.2+cu132"
+      },
+      "recorded_at": "2026-11-19T09:58:31.882026+00:00",
+      "collected": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "compat_note": "measured with a ComfyUI server running on the shim (SD1.5 v1-5-pruned-emaonly checkpoint) and the Jittor/jittor#18190 compat changes"
+    },
+    "websockets-api-example-ws-images:cuda": {
+      "schema_version": 1,
+      "backend": "jittor",
+      "device": "cuda",
+      "hardware": "NVIDIA GeForce RTX 4090",
+      "suite": "script_examples/websockets_api_example_ws_images.py",
+      "suites": {
+        "script_examples/websockets_api_example_ws_images.py": []
+      },
+      "command": [
+        "/home/yizhang/envs/eco-diffusers/bin/python",
+        "script_examples/websockets_api_example_ws_images.py"
+      ],
+      "exit_code": 0,
+      "nodes": [
+        "script_examples/websockets_api_example_ws_images.py::run"
+      ],
+      "upstream_commit": "0263e48806e5be43fa926d3961caac29cd268d84",
+      "upstream_version": "master",
+      "versions": {
+        "jittor": "2.0.2",
+        "jittor-compat": "2.0.2",
+        "comfy": "0263e488",
+        "torchvision": "0.29.2+cu132"
+      },
+      "recorded_at": "2026-11-19T09:58:31.882450+00:00",
+      "collected": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "compat_note": "measured with a ComfyUI server running on the shim (SD1.5 v1-5-pruned-emaonly checkpoint) and the Jittor/jittor#18190 compat changes"
+    }
+  },
   "suites": {
     "smoke:ascend": {
       "schema_version": 1,
