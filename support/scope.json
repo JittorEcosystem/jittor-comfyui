@@ -45,8 +45,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "在 1 张 Ascend 910B3 上使用本地 Jittor 候选 5d94bbc26 和校验过哈希的官方 SD 1.5 权重。集成固定版本尚待验收。固定 ComfyUI 源码的 Embedding 权重加载路径读取缺失的 bias。隔离诊断副本补齐该属性并保护可选偏置计算后，20 步生成以零回退完成。REST 请求保存了 512×512 PNG。",
-            "en": "Tested on one Ascend 910B3 with local Jittor candidate 5d94bbc26 and checksum-verified official SD 1.5 weights. Validation against the integration pin remains pending. The pinned ComfyUI Embedding path accesses a missing bias attribute. An isolated diagnostic checkout initialized the attribute and guarded optional-bias accounting. Its 20-step generation completed with zero backend fallback. The REST request saved a 512×512 PNG."
+            "zh": "在 1 张 Ascend 910B3 上，未经修改的固定 ComfyUI 源码搭配本地 Jittor 候选 d241a7b9f 和校验过哈希的官方 SD 1.5 权重，以零回退完成 20 步生成。修复使 Embedding 构造过程调用子类 reset_parameters，原生 PyTorch 对照也通过。集成固定 Jittor 版本尚待验收。REST 请求保存了 512×512 PNG。",
+            "en": "On one Ascend 910B3, the unmodified pinned ComfyUI source completed 20-step generation with zero backend fallback, local Jittor candidate d241a7b9f, and checksum-verified official SD 1.5 weights. This candidate calls the Embedding subclass reset_parameters during construction. Native PyTorch also passed the control run. Validation against the integration's Jittor pin is pending. The REST request saved a 512×512 PNG."
           }
         }
       }
@@ -83,8 +83,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "在 1 张 Ascend 910B3 上使用本地 Jittor 候选 5d94bbc26 和校验过哈希的官方 SD 1.5 权重。集成固定版本尚待验收。固定 ComfyUI 源码的 Embedding 权重加载路径读取缺失的 bias。隔离诊断副本补齐该属性并保护可选偏置计算后，20 步生成以零回退完成。WebSocket 收到完成事件，并通过 HTTP 读取图像。",
-            "en": "Tested on one Ascend 910B3 with local Jittor candidate 5d94bbc26 and checksum-verified official SD 1.5 weights. Validation against the integration pin remains pending. The pinned ComfyUI Embedding path accesses a missing bias attribute. An isolated diagnostic checkout initialized the attribute and guarded optional-bias accounting. Its 20-step generation completed with zero backend fallback. The WebSocket completion event arrived and the client retrieved the image over HTTP."
+            "zh": "在 1 张 Ascend 910B3 上，未经修改的固定 ComfyUI 源码搭配本地 Jittor 候选 d241a7b9f 和校验过哈希的官方 SD 1.5 权重，以零回退完成 20 步生成。修复使 Embedding 构造过程调用子类 reset_parameters，原生 PyTorch 对照也通过。集成固定 Jittor 版本尚待验收。WebSocket 收到完成事件，并通过 HTTP 读取图像。",
+            "en": "On one Ascend 910B3, the unmodified pinned ComfyUI source completed 20-step generation with zero backend fallback, local Jittor candidate d241a7b9f, and checksum-verified official SD 1.5 weights. This candidate calls the Embedding subclass reset_parameters during construction. Native PyTorch also passed the control run. Validation against the integration's Jittor pin is pending. The WebSocket completion event arrived and the client retrieved the image over HTTP."
           }
         }
       }
@@ -121,8 +121,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "在 1 张 Ascend 910B3 上使用本地 Jittor 候选 5d94bbc26 和校验过哈希的官方 SD 1.5 权重。集成固定版本尚待验收。固定 ComfyUI 源码的 Embedding 权重加载路径读取缺失的 bias。隔离诊断副本补齐该属性并保护可选偏置计算后，20 步生成以零回退完成。启用上游附带的 SaveImageWebsocket 节点，客户端接收并校验了 512×512 PNG。",
-            "en": "Tested on one Ascend 910B3 with local Jittor candidate 5d94bbc26 and checksum-verified official SD 1.5 weights. Validation against the integration pin remains pending. The pinned ComfyUI Embedding path accesses a missing bias attribute. An isolated diagnostic checkout initialized the attribute and guarded optional-bias accounting. Its 20-step generation completed with zero backend fallback. With the bundled SaveImageWebsocket node enabled, the client received and validated a 512×512 PNG."
+            "zh": "在 1 张 Ascend 910B3 上，未经修改的固定 ComfyUI 源码搭配本地 Jittor 候选 d241a7b9f 和校验过哈希的官方 SD 1.5 权重，以零回退完成 20 步生成。修复使 Embedding 构造过程调用子类 reset_parameters，原生 PyTorch 对照也通过。集成固定 Jittor 版本尚待验收。启用上游附带的 SaveImageWebsocket 节点，客户端另用不同种子运行一次，实际接收并校验了 512×512 PNG。",
+            "en": "On one Ascend 910B3, the unmodified pinned ComfyUI source completed 20-step generation with zero backend fallback, local Jittor candidate d241a7b9f, and checksum-verified official SD 1.5 weights. This candidate calls the Embedding subclass reset_parameters during construction. Native PyTorch also passed the control run. Validation against the integration's Jittor pin is pending. With the bundled SaveImageWebsocket node enabled, a separate run with a different seed received and validated a 512×512 PNG."
           }
         }
       }

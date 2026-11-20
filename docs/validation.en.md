@@ -34,7 +34,7 @@ Upstream example: [`script_examples/basic_api_example.py`](https://github.com/Co
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | NVIDIA / CUDA | Passed | official suite script_examples/basic_api_example.py |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Tested on one Ascend 910B3 with local Jittor candidate 5d94bbc26 and checksum-verified official SD 1.5 weights. Validation against the integration pin remains pending. The pinned ComfyUI Embedding path accesses a missing bias attribute. An isolated diagnostic checkout initialized the attribute and guarded optional-bias accounting. Its 20-step generation completed with zero backend fallback. The REST request saved a 512×512 PNG. |
+| Ascend | Blocked | On one Ascend 910B3, the unmodified pinned ComfyUI source completed 20-step generation with zero backend fallback, local Jittor candidate d241a7b9f, and checksum-verified official SD 1.5 weights. This candidate calls the Embedding subclass reset_parameters during construction. Native PyTorch also passed the control run. Validation against the integration's Jittor pin is pending. The REST request saved a 512×512 PNG. |
 
 See `basic-api-example:cuda` in [support/results.json](../support/results.json) (written by `python tools/run_upstream_tests.py`).
 
@@ -49,7 +49,7 @@ Upstream example: [`script_examples/websockets_api_example.py`](https://github.c
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | NVIDIA / CUDA | Passed | official suite script_examples/websockets_api_example.py |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Tested on one Ascend 910B3 with local Jittor candidate 5d94bbc26 and checksum-verified official SD 1.5 weights. Validation against the integration pin remains pending. The pinned ComfyUI Embedding path accesses a missing bias attribute. An isolated diagnostic checkout initialized the attribute and guarded optional-bias accounting. Its 20-step generation completed with zero backend fallback. The WebSocket completion event arrived and the client retrieved the image over HTTP. |
+| Ascend | Blocked | On one Ascend 910B3, the unmodified pinned ComfyUI source completed 20-step generation with zero backend fallback, local Jittor candidate d241a7b9f, and checksum-verified official SD 1.5 weights. This candidate calls the Embedding subclass reset_parameters during construction. Native PyTorch also passed the control run. Validation against the integration's Jittor pin is pending. The WebSocket completion event arrived and the client retrieved the image over HTTP. |
 
 See `websockets-api-example:cuda` in [support/results.json](../support/results.json) (written by `python tools/run_upstream_tests.py`).
 
@@ -64,6 +64,6 @@ Upstream example: [`script_examples/websockets_api_example_ws_images.py`](https:
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 | NVIDIA / CUDA | Passed | official suite script_examples/websockets_api_example_ws_images.py |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Tested on one Ascend 910B3 with local Jittor candidate 5d94bbc26 and checksum-verified official SD 1.5 weights. Validation against the integration pin remains pending. The pinned ComfyUI Embedding path accesses a missing bias attribute. An isolated diagnostic checkout initialized the attribute and guarded optional-bias accounting. Its 20-step generation completed with zero backend fallback. With the bundled SaveImageWebsocket node enabled, the client received and validated a 512×512 PNG. |
+| Ascend | Blocked | On one Ascend 910B3, the unmodified pinned ComfyUI source completed 20-step generation with zero backend fallback, local Jittor candidate d241a7b9f, and checksum-verified official SD 1.5 weights. This candidate calls the Embedding subclass reset_parameters during construction. Native PyTorch also passed the control run. Validation against the integration's Jittor pin is pending. With the bundled SaveImageWebsocket node enabled, a separate run with a different seed received and validated a 512×512 PNG. |
 
 See `websockets-api-example-ws-images:cuda` in [support/results.json](../support/results.json) (written by `python tools/run_upstream_tests.py`).
