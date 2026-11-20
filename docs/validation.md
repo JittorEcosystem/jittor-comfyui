@@ -34,7 +34,7 @@
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 | NVIDIA / CUDA | 通过 | official suite script_examples/basic_api_example.py |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 在 1 张 Ascend 910B3 上，未经修改的固定 ComfyUI 源码搭配本地 Jittor 候选 ec3a986547e03c6508aba7b05da9ba6a8b93fa3c 和校验过哈希的官方 SD 1.5 权重，以零回退完成 20 步生成。修复使 Embedding 构造过程调用子类 reset_parameters，原生 PyTorch 对照也通过。集成固定 Jittor 版本尚待验收。REST 请求保存了 512×512 PNG。 |
+| Ascend | 阻塞 | 在 1 张 Ascend 910B3 上，未经修改的固定 ComfyUI 源码搭配本地 Jittor 候选 ec3a986547e03c6508aba7b05da9ba6a8b93fa3c 和校验过哈希的官方 SD 1.5 权重，以零回退完成 20 步生成。修复使 Embedding 构造过程调用子类 reset_parameters，原生 PyTorch 对照也通过。固定 Jittor 版本启用严格回退策略启动同一服务时，因缺少 torch.backends.cudnn.is_available 在启动阶段退出，尚未接收客户端请求。REST 请求保存了 512×512 PNG。 |
 
 运行记录见 [support/results.json](../support/results.json) 中的 `basic-api-example:cuda`（`python tools/run_upstream_tests.py` 生成）。
 
@@ -49,7 +49,7 @@
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 | NVIDIA / CUDA | 通过 | official suite script_examples/websockets_api_example.py |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 在 1 张 Ascend 910B3 上，未经修改的固定 ComfyUI 源码搭配本地 Jittor 候选 ec3a986547e03c6508aba7b05da9ba6a8b93fa3c 和校验过哈希的官方 SD 1.5 权重，以零回退完成 20 步生成。修复使 Embedding 构造过程调用子类 reset_parameters，原生 PyTorch 对照也通过。集成固定 Jittor 版本尚待验收。WebSocket 收到完成事件，并通过 HTTP 读取和校验了 512×512 PNG。此请求复用了同一服务进程中的相同工作流缓存。 |
+| Ascend | 阻塞 | 在 1 张 Ascend 910B3 上，未经修改的固定 ComfyUI 源码搭配本地 Jittor 候选 ec3a986547e03c6508aba7b05da9ba6a8b93fa3c 和校验过哈希的官方 SD 1.5 权重，以零回退完成 20 步生成。修复使 Embedding 构造过程调用子类 reset_parameters，原生 PyTorch 对照也通过。固定 Jittor 版本启用严格回退策略启动同一服务时，因缺少 torch.backends.cudnn.is_available 在启动阶段退出，尚未接收客户端请求。WebSocket 收到完成事件，并通过 HTTP 读取和校验了 512×512 PNG。此请求复用了同一服务进程中的相同工作流缓存。 |
 
 运行记录见 [support/results.json](../support/results.json) 中的 `websockets-api-example:cuda`（`python tools/run_upstream_tests.py` 生成）。
 
@@ -64,6 +64,6 @@
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 | NVIDIA / CUDA | 通过 | official suite script_examples/websockets_api_example_ws_images.py |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 在 1 张 Ascend 910B3 上，未经修改的固定 ComfyUI 源码搭配本地 Jittor 候选 ec3a986547e03c6508aba7b05da9ba6a8b93fa3c 和校验过哈希的官方 SD 1.5 权重，以零回退完成 20 步生成。修复使 Embedding 构造过程调用子类 reset_parameters，原生 PyTorch 对照也通过。集成固定 Jittor 版本尚待验收。启用上游附带的 SaveImageWebsocket 节点，客户端另用不同种子运行一次，实际接收并校验了 512×512 PNG。 |
+| Ascend | 阻塞 | 在 1 张 Ascend 910B3 上，未经修改的固定 ComfyUI 源码搭配本地 Jittor 候选 ec3a986547e03c6508aba7b05da9ba6a8b93fa3c 和校验过哈希的官方 SD 1.5 权重，以零回退完成 20 步生成。修复使 Embedding 构造过程调用子类 reset_parameters，原生 PyTorch 对照也通过。固定 Jittor 版本启用严格回退策略启动同一服务时，因缺少 torch.backends.cudnn.is_available 在启动阶段退出，尚未接收客户端请求。启用上游附带的 SaveImageWebsocket 节点，客户端另用不同种子运行一次，实际接收并校验了 512×512 PNG。 |
 
 运行记录见 [support/results.json](../support/results.json) 中的 `websockets-api-example-ws-images:cuda`（`python tools/run_upstream_tests.py` 生成）。
