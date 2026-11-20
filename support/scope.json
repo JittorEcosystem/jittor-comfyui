@@ -32,8 +32,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "RTX 4090 上的 Jittor 服务端启动在 torch.backends.cudnn.is_available 处失败，尚未处理客户端生成请求。",
-            "en": "The Jittor server startup on the RTX 4090 stopped at torch.backends.cudnn.is_available before it could handle the clients' generation requests."
+            "zh": "固定 Jittor 版本在 cuDNN 可用性查询处启动失败。Jittor 0ab80932e 加兼容候选及 ComfyUI Embedding 初始化补丁后，原客户端在 RTX 4090 上使用完整 SD1.5 权重，独立完成 20 步去噪，并经HTTP history 与 view 接口取回一张 512×512 PNG。启用 --disable-dynamic-vram 和 --cache-none，未命中节点缓存，后端回退 0 次。Slurm 194583。",
+            "en": "The pinned Jittor run stopped at the cuDNN availability query. With compatibility candidates on Jittor 0ab80932e and the ComfyUI Embedding initialization patch, the original client ran all 20 denoising steps using the full SD1.5 weights on an RTX 4090. It received one 512×512 PNG via HTTP history and view endpoints. The server used --disable-dynamic-vram and --cache-none, with zero cached nodes and zero backend fallback. Slurm 194583."
           }
         },
         "rocm": {
@@ -71,8 +71,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "RTX 4090 上的 Jittor 服务端启动在 torch.backends.cudnn.is_available 处失败，尚未处理客户端生成请求。",
-            "en": "The Jittor server startup on the RTX 4090 stopped at torch.backends.cudnn.is_available before it could handle the clients' generation requests."
+            "zh": "固定 Jittor 版本在 cuDNN 可用性查询处启动失败。Jittor 0ab80932e 加兼容候选及 ComfyUI Embedding 初始化补丁后，原客户端在 RTX 4090 上使用完整 SD1.5 权重，独立完成 20 步去噪，并经WebSocket 事件与 HTTP 图像取回取回一张 512×512 PNG。启用 --disable-dynamic-vram 和 --cache-none，未命中节点缓存，后端回退 0 次。Slurm 194583。",
+            "en": "The pinned Jittor run stopped at the cuDNN availability query. With compatibility candidates on Jittor 0ab80932e and the ComfyUI Embedding initialization patch, the original client ran all 20 denoising steps using the full SD1.5 weights on an RTX 4090. It received one 512×512 PNG via WebSocket events and HTTP image retrieval. The server used --disable-dynamic-vram and --cache-none, with zero cached nodes and zero backend fallback. Slurm 194583."
           }
         },
         "rocm": {
@@ -110,8 +110,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "RTX 4090 上的 Jittor 服务端启动在 torch.backends.cudnn.is_available 处失败，尚未处理客户端生成请求。",
-            "en": "The Jittor server startup on the RTX 4090 stopped at torch.backends.cudnn.is_available before it could handle the clients' generation requests."
+            "zh": "固定 Jittor 版本在 cuDNN 可用性查询处启动失败。Jittor 0ab80932e 加兼容候选及 ComfyUI Embedding 初始化补丁后，原客户端在 RTX 4090 上使用完整 SD1.5 权重，独立完成 20 步去噪，并经WebSocket 二进制图像帧取回一张 512×512 PNG。启用 --disable-dynamic-vram 和 --cache-none，未命中节点缓存，后端回退 0 次。Slurm 194583。",
+            "en": "The pinned Jittor run stopped at the cuDNN availability query. With compatibility candidates on Jittor 0ab80932e and the ComfyUI Embedding initialization patch, the original client ran all 20 denoising steps using the full SD1.5 weights on an RTX 4090. It received one 512×512 PNG via a binary PNG frame over WebSocket. The server used --disable-dynamic-vram and --cache-none, with zero cached nodes and zero backend fallback. Slurm 194583."
           }
         },
         "rocm": {
