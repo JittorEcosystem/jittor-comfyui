@@ -32,7 +32,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 阻塞 | 锁定框架在 cuDNN 可用性查询时停止。基于 10ba0dd8 并加入 Jittor #18221 和 #18222 后，RTX 4090 上运行原版 ComfyUI 服务端与该官方客户端。使用完整 SD1.5 权重，关闭缓存后独立运行 20 步去噪并返回 512×512 PNG，后端回退 0 次。作业 194978。 |
+| NVIDIA / CUDA | 阻塞 | 锁定框架在 cuDNN 可用性查询时停止。 对锁定版单独补齐启动和模型加载所需接口后，原版 HTTP 工作流进入 SD1.5 去噪，首个交叉注意力因 Q/K/V dtype 不一致而停止。作业 196076。 [验证记录](https://github.com/JittorEcosystem/jittor-comfyui/pull/17#issuecomment-7051450633) 基于 10ba0dd8 并加入 Jittor #18221 和 #18222 后，RTX 4090 上运行原版 ComfyUI 服务端与该官方客户端。使用完整 SD1.5 权重，关闭缓存后独立运行 20 步去噪并返回 512×512 PNG，后端回退 0 次。作业 194978。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 
@@ -45,7 +45,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 阻塞 | 锁定框架在 cuDNN 可用性查询时停止。基于 10ba0dd8 并加入 Jittor #18221 和 #18222 后，RTX 4090 上运行原版 ComfyUI 服务端与该官方客户端。使用完整 SD1.5 权重，关闭缓存后独立运行 20 步去噪并返回 512×512 PNG，后端回退 0 次。作业 194978。 |
+| NVIDIA / CUDA | 阻塞 | 锁定框架在 cuDNN 可用性查询时停止。 对锁定版单独补齐启动和模型加载所需接口后，原版 HTTP 工作流进入 SD1.5 去噪，首个交叉注意力因 Q/K/V dtype 不一致而停止。作业 196076。 [验证记录](https://github.com/JittorEcosystem/jittor-comfyui/pull/17#issuecomment-7051450633) 基于 10ba0dd8 并加入 Jittor #18221 和 #18222 后，RTX 4090 上运行原版 ComfyUI 服务端与该官方客户端。使用完整 SD1.5 权重，关闭缓存后独立运行 20 步去噪并返回 512×512 PNG，后端回退 0 次。作业 194978。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 
@@ -58,6 +58,6 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 阻塞 | 锁定框架在 cuDNN 可用性查询时停止。基于 10ba0dd8 并加入 Jittor #18221 和 #18222 后，RTX 4090 上运行原版 ComfyUI 服务端与该官方客户端。使用完整 SD1.5 权重，关闭缓存后独立运行 20 步去噪并返回 512×512 PNG，后端回退 0 次。作业 194978。 |
+| NVIDIA / CUDA | 阻塞 | 锁定框架在 cuDNN 可用性查询时停止。 对锁定版单独补齐启动和模型加载所需接口后，原版 HTTP 工作流进入 SD1.5 去噪，首个交叉注意力因 Q/K/V dtype 不一致而停止。作业 196076。 [验证记录](https://github.com/JittorEcosystem/jittor-comfyui/pull/17#issuecomment-7051450633) 基于 10ba0dd8 并加入 Jittor #18221 和 #18222 后，RTX 4090 上运行原版 ComfyUI 服务端与该官方客户端。使用完整 SD1.5 权重，关闭缓存后独立运行 20 步去噪并返回 512×512 PNG，后端回退 0 次。作业 194978。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |

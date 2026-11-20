@@ -32,7 +32,7 @@ Upstream example: [`script_examples/basic_api_example.py`](https://github.com/Co
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
-| NVIDIA / CUDA | Blocked | The locked framework stopped at the cuDNN availability query. On Jittor 10ba0dd8 with #18221 and #18222, the stock ComfyUI server and this official client ran on one RTX 4090 with the full SD1.5 checkpoint. With caching disabled, the workflow completed 20 denoising steps and returned a 512×512 PNG with zero backend fallback attempts. Slurm job 194978. |
+| NVIDIA / CUDA | Blocked | The locked framework stopped at the cuDNN availability query. An isolated candidate based on that lock reached SD1.5 denoising with the stock HTTP workflow after adding the required startup and model-loading interfaces. The first cross-attention call failed on a query, key, and value dtype mismatch. Job 196076. [Validation record](https://github.com/JittorEcosystem/jittor-comfyui/pull/17#issuecomment-7051450633) On Jittor 10ba0dd8 with #18221 and #18222, the stock ComfyUI server and this official client ran on one RTX 4090 with the full SD1.5 checkpoint. With caching disabled, the workflow completed 20 denoising steps and returned a 512×512 PNG with zero backend fallback attempts. Slurm job 194978. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 
@@ -45,7 +45,7 @@ Upstream example: [`script_examples/websockets_api_example.py`](https://github.c
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
-| NVIDIA / CUDA | Blocked | The locked framework stopped at the cuDNN availability query. On Jittor 10ba0dd8 with #18221 and #18222, the stock ComfyUI server and this official client ran on one RTX 4090 with the full SD1.5 checkpoint. With caching disabled, the workflow completed 20 denoising steps and returned a 512×512 PNG with zero backend fallback attempts. Slurm job 194978. |
+| NVIDIA / CUDA | Blocked | The locked framework stopped at the cuDNN availability query. An isolated candidate based on that lock reached SD1.5 denoising with the stock HTTP workflow after adding the required startup and model-loading interfaces. The first cross-attention call failed on a query, key, and value dtype mismatch. Job 196076. [Validation record](https://github.com/JittorEcosystem/jittor-comfyui/pull/17#issuecomment-7051450633) On Jittor 10ba0dd8 with #18221 and #18222, the stock ComfyUI server and this official client ran on one RTX 4090 with the full SD1.5 checkpoint. With caching disabled, the workflow completed 20 denoising steps and returned a 512×512 PNG with zero backend fallback attempts. Slurm job 194978. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 
@@ -58,6 +58,6 @@ Upstream example: [`script_examples/websockets_api_example_ws_images.py`](https:
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
-| NVIDIA / CUDA | Blocked | The locked framework stopped at the cuDNN availability query. On Jittor 10ba0dd8 with #18221 and #18222, the stock ComfyUI server and this official client ran on one RTX 4090 with the full SD1.5 checkpoint. With caching disabled, the workflow completed 20 denoising steps and returned a 512×512 PNG with zero backend fallback attempts. Slurm job 194978. |
+| NVIDIA / CUDA | Blocked | The locked framework stopped at the cuDNN availability query. An isolated candidate based on that lock reached SD1.5 denoising with the stock HTTP workflow after adding the required startup and model-loading interfaces. The first cross-attention call failed on a query, key, and value dtype mismatch. Job 196076. [Validation record](https://github.com/JittorEcosystem/jittor-comfyui/pull/17#issuecomment-7051450633) On Jittor 10ba0dd8 with #18221 and #18222, the stock ComfyUI server and this official client ran on one RTX 4090 with the full SD1.5 checkpoint. With caching disabled, the workflow completed 20 denoising steps and returned a 512×512 PNG with zero backend fallback attempts. Slurm job 194978. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
