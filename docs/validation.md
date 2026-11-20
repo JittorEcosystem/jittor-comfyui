@@ -32,7 +32,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 阻塞 | 固定 Jittor 版本在 cuDNN 可用性查询处启动失败。Jittor 0ab80932e 加兼容候选及 ComfyUI Embedding 初始化补丁后，原客户端在 RTX 4090 上使用完整 SD1.5 权重，独立完成 20 步去噪，并经HTTP history 与 view 接口取回一张 512×512 PNG。启用 --disable-dynamic-vram 和 --cache-none，未命中节点缓存，后端回退 0 次。Slurm 194583。 |
+| NVIDIA / CUDA | 阻塞 | 锁定框架在 cuDNN 可用性查询时停止。基于 10ba0dd8 并加入 Jittor #18221 和 #18222 后，RTX 4090 上运行原版 ComfyUI 服务端与该官方客户端。使用完整 SD1.5 权重，关闭缓存后独立运行 20 步去噪并返回 512×512 PNG，后端回退 0 次。作业 194978。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 
@@ -45,7 +45,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 阻塞 | 固定 Jittor 版本在 cuDNN 可用性查询处启动失败。Jittor 0ab80932e 加兼容候选及 ComfyUI Embedding 初始化补丁后，原客户端在 RTX 4090 上使用完整 SD1.5 权重，独立完成 20 步去噪，并经WebSocket 事件与 HTTP 图像取回取回一张 512×512 PNG。启用 --disable-dynamic-vram 和 --cache-none，未命中节点缓存，后端回退 0 次。Slurm 194583。 |
+| NVIDIA / CUDA | 阻塞 | 锁定框架在 cuDNN 可用性查询时停止。基于 10ba0dd8 并加入 Jittor #18221 和 #18222 后，RTX 4090 上运行原版 ComfyUI 服务端与该官方客户端。使用完整 SD1.5 权重，关闭缓存后独立运行 20 步去噪并返回 512×512 PNG，后端回退 0 次。作业 194978。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
 
@@ -58,6 +58,6 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |
-| NVIDIA / CUDA | 阻塞 | 固定 Jittor 版本在 cuDNN 可用性查询处启动失败。Jittor 0ab80932e 加兼容候选及 ComfyUI Embedding 初始化补丁后，原客户端在 RTX 4090 上使用完整 SD1.5 权重，独立完成 20 步去噪，并经WebSocket 二进制图像帧取回一张 512×512 PNG。启用 --disable-dynamic-vram 和 --cache-none，未命中节点缓存，后端回退 0 次。Slurm 194583。 |
+| NVIDIA / CUDA | 阻塞 | 锁定框架在 cuDNN 可用性查询时停止。基于 10ba0dd8 并加入 Jittor #18221 和 #18222 后，RTX 4090 上运行原版 ComfyUI 服务端与该官方客户端。使用完整 SD1.5 权重，关闭缓存后独立运行 20 步去噪并返回 512×512 PNG，后端回退 0 次。作业 194978。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 execution_test 套件已在 Ascend 上 8/8 通过；示例任务仍需要运行中的 ComfyUI 服务与模型文件 |

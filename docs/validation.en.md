@@ -32,7 +32,7 @@ Upstream example: [`script_examples/basic_api_example.py`](https://github.com/Co
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
-| NVIDIA / CUDA | Blocked | The pinned Jittor run stopped at the cuDNN availability query. With compatibility candidates on Jittor 0ab80932e and the ComfyUI Embedding initialization patch, the original client ran all 20 denoising steps using the full SD1.5 weights on an RTX 4090. It received one 512×512 PNG via HTTP history and view endpoints. The server used --disable-dynamic-vram and --cache-none, with zero cached nodes and zero backend fallback. Slurm 194583. |
+| NVIDIA / CUDA | Blocked | The locked framework stopped at the cuDNN availability query. On Jittor 10ba0dd8 with #18221 and #18222, the stock ComfyUI server and this official client ran on one RTX 4090 with the full SD1.5 checkpoint. With caching disabled, the workflow completed 20 denoising steps and returned a 512×512 PNG with zero backend fallback attempts. Slurm job 194978. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 
@@ -45,7 +45,7 @@ Upstream example: [`script_examples/websockets_api_example.py`](https://github.c
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
-| NVIDIA / CUDA | Blocked | The pinned Jittor run stopped at the cuDNN availability query. With compatibility candidates on Jittor 0ab80932e and the ComfyUI Embedding initialization patch, the original client ran all 20 denoising steps using the full SD1.5 weights on an RTX 4090. It received one 512×512 PNG via WebSocket events and HTTP image retrieval. The server used --disable-dynamic-vram and --cache-none, with zero cached nodes and zero backend fallback. Slurm 194583. |
+| NVIDIA / CUDA | Blocked | The locked framework stopped at the cuDNN availability query. On Jittor 10ba0dd8 with #18221 and #18222, the stock ComfyUI server and this official client ran on one RTX 4090 with the full SD1.5 checkpoint. With caching disabled, the workflow completed 20 denoising steps and returned a 512×512 PNG with zero backend fallback attempts. Slurm job 194978. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
 
@@ -58,6 +58,6 @@ Upstream example: [`script_examples/websockets_api_example_ws_images.py`](https:
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
-| NVIDIA / CUDA | Blocked | The pinned Jittor run stopped at the cuDNN availability query. With compatibility candidates on Jittor 0ab80932e and the ComfyUI Embedding initialization patch, the original client ran all 20 denoising steps using the full SD1.5 weights on an RTX 4090. It received one 512×512 PNG via a binary PNG frame over WebSocket. The server used --disable-dynamic-vram and --cache-none, with zero cached nodes and zero backend fallback. Slurm 194583. |
+| NVIDIA / CUDA | Blocked | The locked framework stopped at the cuDNN availability query. On Jittor 10ba0dd8 with #18221 and #18222, the stock ComfyUI server and this official client ran on one RTX 4090 with the full SD1.5 checkpoint. With caching disabled, the workflow completed 20 denoising steps and returned a 512×512 PNG with zero backend fallback attempts. Slurm job 194978. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official execution_test suite passes 8/8 on Ascend; the example tasks still need a running ComfyUI server and model files |
